@@ -12,7 +12,7 @@
 
 - HTML5 e CSS3
 - Git e GitHub
-- Organização e lógica de processos
+- Organização
 - Curiosidade e vontade de aprender sempre!
 
 ---
@@ -20,14 +20,13 @@
 ### 📌 Repositórios em destaque
 
 - [meu-primeiro-site](https://github.com/seu-usuario/meu-primeiro-site) – Projeto simples com HTML e CSS para praticar estruturação e estilos.
-- *(adicione conforme for criando)*
 
 ---
 
 ### 📬 Contato
 
-- Email: jamilly.emilly@exemplo.com  
-- LinkedIn: [linkedin.com/in/seuusuario](https://linkedin.com/in/seuusuario)
+- Email: jamilly.emilly69@gmail.com  
+- LinkedIn:
 
 ---
 
